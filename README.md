@@ -1,16 +1,28 @@
-## Hi there 👋
+# Adam Toffic
 
-<!--
-**adamtoffic/adamtoffic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software builder and final-year IT student in Ghana (graduating Oct 2027). I build practical, open-source software for everyday problems in my community and across Ghana.
 
-Here are some ideas to get you started:
+## Currently Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Repota](https://repota.app)** ([Source](https://github.com/adamtoffic/repota))  
+A free, open-source web app that helps Ghanaian teachers record SBA scores and print GES-aligned report cards from KG to SHS.
+
+- Works offline after initial load, built for schools with unreliable internet.
+- Keeps student records strictly on-device by default, with no required account and password-encrypted `.repota` backups.
+- Built with TypeScript, React, and local-first browser storage.
+
+Repota is the first of several tools I plan to release for real, everyday workflows in Ghana.
+
+## Principles
+
+- **Design for real constraints.** Software for Ghana should stay fast and usable without constant internet or high-end hardware.
+- **Privacy by default.** If a tool does not strictly need a central server, user data should stay on their own device.
+- **Practical over flashy.** Clear workflows and reliable output matter more than feature bloat.
+
+## Get in Touch
+
+Contributions, bug reports, and ideas from developers and educators are always welcome on Repota. I'm also open to software engineering internships, collaborations, and opportunities ahead of graduating in October 2027.
+
+- Email: [your-email@example.com](mailto:adam.toffic.dev@gmail.com)
+- LinkedIn: [linkedin.com/in/adamtoffic](https://linkedin.com/in/adamtoffic)
+- Project: [repota.app](https://repota.app)
