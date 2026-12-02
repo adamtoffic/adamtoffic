@@ -23,6 +23,6 @@ Repota is the first of several tools I plan to release for real, everyday workfl
 
 Contributions, bug reports, and ideas from developers and educators are always welcome on Repota. I'm also open to software engineering internships, collaborations, and opportunities ahead of graduating in October 2027.
 
-- Email: [your-email@example.com](mailto:adam.toffic.dev@gmail.com)
+- Email: [adam.toffic.dev@gmail.com](mailto:adam.toffic.dev@gmail.com)
 - LinkedIn: [linkedin.com/in/adamtoffic](https://linkedin.com/in/adamtoffic)
 - Project: [repota.app](https://repota.app)
